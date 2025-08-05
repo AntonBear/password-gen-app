@@ -1,3 +1,30 @@
 <resources>
-    <string name="app_name">password-gen-appp</string>
+    <string name="app_name">password-gen-app</string>
+    <string name="file_saved">Файл успешно сохранён</string>
+    <string name="file_save_error">Ошибка при сохранении файла</string>
+    <string name="import_successful">Импорт завершён</string>
+    <string name="import_cancelled">Импорт отменён</string>
+    <string name="import_success">Пароли успешно импортированы</string>
+    <string name="import_failed">Ошибка при импорте паролей</string>
+    <string name="enter_charset">Введите набор символов</string>
+    <string name="enter_valid_length">Введите корректную длину</string>
+    <string name="password_generated">Пароль сгенерирован</string>
+    <string name="generate_password">Сгенерировать</string>
+    <string name="import_from_file">Загрузить из файла</string>
+    <string name="all_passwords">Все пароли</string>
+    <string name="loading">Загрузка</string>
+    <string name="imported_passwords">Импортированные</string>
+    <string name="export_all_passwords">Выгрузить все пароли</string>
+    <string name="export_generated_passwords">Выгрузить сгенерированные</string>
+    <string name="password_label">Пароль</string>
+    <string name="copy">Копировать</string>
+    <string name="delete">Удалить</string>
+    <string name="password_copied">Пароль скопирован</string>
+    <string name="no_access_to_folder">Не удалось получить доступ к папке</string>
+    <string name="entropy_label">Энтропия: %1$.2f</string>
+    <string name="charset_label">Набор символов: %1$s</string>
+    <string name="copy_description">Копировать</string>
+    <string name="delete_description">Удалить</string>
+    <string name="nav_generate">Генерация</string>
+    <string name="nav_passwords">Пароли</string>
 </resources>
