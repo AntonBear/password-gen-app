@@ -1,4 +1,4 @@
-package com.anton.password_gen_appp
+package com.anton.password_gen_app
 
 import org.junit.Test
 
